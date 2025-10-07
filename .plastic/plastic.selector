@@ -1,0 +1,4 @@
+repository "EP4_SONIDOS@Bossman_Theboss@cloud"
+  path "/"
+    br "/main"
+    co "/main"
